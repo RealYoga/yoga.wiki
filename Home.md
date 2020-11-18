@@ -1,1 +1,1 @@
-Welcome to the yoga wiki!
+Добро пожаловать в [энциклопедию йоги](https://github.com/RealYoga/yoga/wiki/Энциклопедия-йоги)
